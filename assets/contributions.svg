@@ -371,6 +371,5 @@
 <rect x="729" y="84" width="10" height="10" rx="3" fill="#3cbabf"/>
 <rect x="729" y="98" width="10" height="10" rx="3" fill="#273548"/>
 <rect x="743" y="14" width="10" height="10" rx="3" fill="#1d636d"/>
-<rect x="743" y="28" width="10" height="10" rx="3" fill="#83eee4"/>
-  <path class="snake" d="M 8 61 H 398 V 89 H 412 V 19 H 524 V 89 H 538 V 103 V 89 V 75 V 61 V 47 V 33 V 19 H 552 V 19 V 33 V 47 V 61 V 75 H 566 V 75 V 47 V 33 V 19 H 594 V 47 H 608 V 47 V 61 V 75 V 89 V 103 H 622 V 103 V 61 V 47 V 33 V 19 H 636 V 103 H 650 V 103 V 75 V 19 H 664 V 19 V 75 H 678 V 103 V 33 H 706 V 61 V 89 V 103 H 720 V 103 V 89 V 75 V 61 V 47 V 33 V 19 H 734 V 19 V 33 V 47 V 61 V 75 V 89 H 748 V 33 V 19 H 765" pathLength="100" fill="none" stroke="#bdaaff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="snake" d="M 8 61 H 398 V 89 H 412 V 19 H 524 V 89 H 538 V 103 V 89 V 75 V 61 V 47 V 33 V 19 H 552 V 19 V 33 V 47 V 61 V 75 H 566 V 75 V 47 V 33 V 19 H 594 V 47 H 608 V 47 V 61 V 75 V 89 V 103 H 622 V 103 V 61 V 47 V 33 V 19 H 636 V 103 H 650 V 103 V 75 V 19 H 664 V 19 V 75 H 678 V 103 V 33 H 706 V 61 V 89 V 103 H 720 V 103 V 89 V 75 V 61 V 47 V 33 V 19 H 734 V 19 V 33 V 47 V 61 V 75 V 89 H 748 V 19 H 765" pathLength="100" fill="none" stroke="#bdaaff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
