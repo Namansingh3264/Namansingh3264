@@ -100,9 +100,12 @@ def main():
             break
         current += 1
     top = " · ".join(f"{name} {size / languages.total():.1%}" for name, size in languages.most_common(5))
+    def duration(days):
+        return f"{days} day" if days == 1 else f"{days} days"
+
     summary = (
         f"**{calendar['totalContributions']:,} contributions** · **{repos} public repositories**<br>\n"
-        f"Current streak **{current} days** · Longest streak in this calendar **{max(runs, default=0)} days**\n\n"
+        f"Current streak **{duration(current)}** · Longest streak in this calendar **{duration(max(runs, default=0))}**\n\n"
         f"**Top languages by code size** · {top}\n\n"
         f"<sub>Calendar from {days[0]['date']} to {days[-1]['date']}. "
         "Language shares cover owned public repositories, excluding forks.</sub>"

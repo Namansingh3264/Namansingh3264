@@ -65,7 +65,7 @@ My competitive programming milestones (self-reported) include **500+ DSA problem
 <!-- activity:start -->
 
 **422 contributions** · **11 public repositories**<br>
-Current streak **1 days** · Longest streak in this calendar **15 days**
+Current streak **1 day** · Longest streak in this calendar **15 days**
 
 **Top languages by code size** · TypeScript 48.7% · JavaScript 24.5% · Python 11.6% · C++ 10.4% · CSS 3.4%
 
