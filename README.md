@@ -4,7 +4,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img width="100%" alt="Engineering toolkit / C++, Python, JavaScript, TypeScript, SQL, React, Next.js, HTML5, CSS3, Tailwind CSS, Vite, Tiptap, Node.js, Express.js, FastAPI, REST APIs, WebSocket, WebRTC, LangChain, LangGraph, RAG, Generative AI, Agentic AI, Vector search, Embeddings, ONNX Runtime, PostgreSQL, MongoDB, PGlite, Astra DB, Git, GitHub, GitHub Actions, Vercel, Render, Docker" src="profile/cards/stack-light.svg"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" alt="GitHub statistics · commits 59, PRs 1, issues 0, stars 0, repos 11" src="profile/cards/stats-light.svg"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" alt="Languages by bytes in owned public non-fork repositories" src="profile/cards/languages-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" alt="GitHub statistics · commits 60, PRs 1, issues 0, stars 0, repos 11" src="profile/cards/stats-light.svg"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" alt="Languages by bytes in owned public non-fork repositories" src="profile/cards/languages-light.svg"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/calendar-dark.svg"><img width="100%" alt="Annual contributions and streaks · 2025-12-28 / 2026-12-28" src="profile/cards/calendar-light.svg"></picture>
 
