@@ -8,7 +8,7 @@ try {
  for(const [name,scheme,width] of [['dark-desktop','dark',1440],['light-desktop','light',1440],['mobile','dark',390]]){
   const page=await browser.newPage({viewport:{width,height:950},colorScheme:scheme,reducedMotion:'reduce'})
   await page.goto('http://127.0.0.1:4173/',{waitUntil:'networkidle'})
-  assert.equal(await page.locator('article img').count(),36)
+  assert.equal(await page.locator('article img').count(),33)
   const destinations=await page.locator('article a:has(img)').evaluateAll(links=>links.map(a=>[a.href,a.querySelector('img').alt]))
   // Check the actual GitHub-rendered anchors, including the image hit targets.
   const rendered=await fs.readFile('profile/data/github-rendered.html','utf8')

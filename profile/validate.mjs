@@ -3,11 +3,11 @@ import assert from 'node:assert/strict'
 import sharp from 'sharp'
 import {XMLValidator} from 'fast-xml-parser'
 const files=fs.readdirSync('profile/cards')
-assert.equal(files.length,72)
+assert.equal(files.length,63)
 const readme=fs.readFileSync('README.md','utf8')
 assert.doesNotMatch(readme,/<(?:picture|table)\b/)
 const images=[...readme.matchAll(/<img [^>]*src="profile\/cards\/([\w-]+)\.svg"/g)]
-assert.equal(images.length,36)
+assert.equal(images.length,33)
 for(const [,id] of images){
  assert(!/-(dark|light)$/.test(id))
  const svg=fs.readFileSync('profile/cards/'+id+'.svg','utf8')

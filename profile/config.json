@@ -236,7 +236,8 @@
     "Databases": [
       "PostgreSQL",
       "MongoDB",
-      "PGlite", "Astra DB"
+      "PGlite",
+      "Astra DB"
     ],
     "Deployment & tools": [
       "Git",
@@ -260,8 +261,6 @@
       ],
       "demo": "https://paarley.onrender.com",
       "doc": "docs/WEBRTC.md",
-      "credit": "MIT © 2026 Aditya Raj",
-      "license": "blob/main/LICENSE",
       "url": "https://github.com/Namansingh3264/Paarley"
     },
     {
@@ -276,8 +275,6 @@
       ],
       "demo": "https://docsync-ns3264.vercel.app",
       "doc": "ARCHITECTURE.md",
-      "credit": "",
-      "license": "",
       "url": "https://github.com/Namansingh3264/DocSync"
     },
     {
@@ -292,8 +289,6 @@
       ],
       "demo": "https://repolens-black.vercel.app",
       "doc": "backend/app/services/rag_service.py",
-      "credit": "Derived from Saurabh’s Code_Chat_AI · MIT",
-      "license": "blob/main/LICENSE",
       "url": "https://github.com/Namansingh3264/RepoLenss"
     },
     {
@@ -308,8 +303,6 @@
       ],
       "demo": "https://medilatch-2-0.vercel.app",
       "doc": "server/controllers/appointments.js",
-      "credit": "Original Medilatch apps · Prescripto artwork",
-      "license": "#maintainer-and-license",
       "url": "https://github.com/Namansingh3264/Medilatch2.0"
     },
     {
@@ -324,14 +317,12 @@
       ],
       "demo": "https://dpi-dashboard-pbsa.onrender.com",
       "doc": "src/dpi_mt.cpp",
-      "credit": "",
-      "license": "",
       "url": "https://github.com/Namansingh3264/PacketLens"
     }
   ],
   "social": {
     "GitHub": "https://github.com/Namansingh3264",
-    "LinkedIn": "https://www.linkedin.com/in/naman-singh-a068972b2",
+    "LinkedIn": "https://www.linkedin.com/in/naman-kumar-a068972b2",
     "Email": "mailto:namankumar171005@gmail.com",
     "X": "https://x.com/NamanSingh2488"
   },

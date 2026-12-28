@@ -124,9 +124,6 @@ for(const [theme,p] of Object.entries(c.themes)){
  for(const [id,label,icon] of [['source','Source','GitHub'],['demo','Live demo','Live Demo'],['docs','Docs','Docs']]){
   await card('action-'+id,200,56,label,anim(logo(icon,18,15,25),0)+txt(58,36,label,21))
  }
- for(const [i,p] of c.projects.entries())if(p.credit){
-  await card('credit-'+i,630,40,p.credit,anim(rect(16,15,8,8,sq[2],2))+txt(36,26,p.credit,16,muted)+txt(602,26,'↗',16,muted))
- }
  for(const [i,name] of Object.keys(c.social).entries())await card('social-'+i,300,80,'Contact Naman · '+name,anim(logo(name,23,23,34),.2)+txt(76,48,name,24)+txt(263,46,'↗',19,muted))
  await card('footer',1280,114,'git push origin main · Everything up-to-date.',txt(32,48,'$ git push origin main',23)+txt(32,85,'Everything up-to-date.',18,muted)+loop(42,i=>anim(rect(445+i*19,49,14,19,sq[2+i%3],3),i/27)))
 }
@@ -147,10 +144,8 @@ for(let i=0;i<c.projects.length;i+=2){
  const bodies=pair.map((p,j)=>picture('project-'+(i+j),49,p.url)).join(' ')
  const actions=pair.map(buttons).join(' ')
  parts.push('<p align="center">'+bodies+'<br>'+actions+'</p>')
- const credits=pair.map((p,j)=>p.credit?picture('credit-'+(i+j),49,p.url+(p.license.startsWith('#')?'':'/')+p.license):'')
- if(credits.some(Boolean))parts.push('<p align="'+(credits.every(Boolean)?'center':credits[0]?'left':'right')+'">'+credits.filter(Boolean).join(' ')+'</p>')
 }
-parts.push(Object.entries(c.social).map(([name,url],i)=>picture('social-'+i,23,url)).join(' '),picture('footer',100))
+parts.push(Object.entries(c.social).map(([name,url],i)=>picture('social-'+i,23,url)).join(' '),picture('footer',100),'<sub><a href="https://github.com/'+c.username+'/'+c.username+'/blob/main/profile/CREDITS.md">Project credits and licenses</a></sub>')
 fs.writeFileSync('README.md',parts.join('\n\n')+'\n')
 const content=parts.map(s=>'<section>'+s.replace(/\[([^\]]+)\]\(([^)]+)\)/g,'<a href="$2">$1</a>')+'</section>').join('\n')
 fs.writeFileSync('profile/preview.html',fs.readFileSync('profile/preview-template.html','utf8').replaceAll('{{user}}',esc(c.username)).replaceAll('{{name}}',esc(c.name)).replace('{{content}}',content))
