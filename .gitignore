@@ -1,0 +1,9 @@
+node_modules/
+profile/data/
+.env
+.env.*
+*.pem
+*.key
+profile/avatar.download
+
+profile/previews/

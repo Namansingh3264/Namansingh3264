@@ -1,76 +1,19 @@
-<img src="assets/hero.svg" width="100%" alt="Naman Singh · Full Stack Developer and Competitive Programmer">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/hero-dark.svg"><img width="100%" alt="Naman Singh · Full Stack Development / Backend Engineering / RAG / Generative AI / System Design / Competitive Programming" src="profile/cards/hero-light.svg"></picture>
 
-I’m a computer science student at **IIIT Bhagalpur**. I build full-stack applications and work on the backend systems behind them, from keeping two editors in sync to tracing a generated answer back to a line of code.
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" alt="Personal milestones · git log --graph" src="profile/cards/about-light.svg"></picture>
 
-[Email me](mailto:namankumar171005@gmail.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/naman-singh-a068972b2) &nbsp;·&nbsp; [X](https://x.com/NamanSingh2488)
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img width="100%" alt="Engineering toolkit / C++, Python, JavaScript, TypeScript, SQL, React, Next.js, HTML5, CSS3, Tailwind CSS, Vite, Tiptap, Node.js, Express.js, FastAPI, REST APIs, WebSocket, WebRTC, LangChain, LangGraph, RAG, Generative AI, Agentic AI, Vector search, Embeddings, ONNX Runtime, PostgreSQL, MongoDB, PGlite, Astra DB, Git, GitHub, GitHub Actions, Vercel, Render, Docker" src="profile/cards/stack-light.svg"></picture>
 
-## Selected projects
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" alt="GitHub statistics · commits 59, PRs 1, issues 0, stars 0, repos 11" src="profile/cards/stats-light.svg"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" alt="Languages by bytes in owned public non-fork repositories" src="profile/cards/languages-light.svg"></picture>
 
-<table>
-<tr>
-<td width="64" valign="top"><img width="52" src="assets/paarley.svg" alt=""></td>
-<td><strong><a href="https://github.com/Namansingh3264/Paarley">Paarley</a></strong> &nbsp;·&nbsp; Peer-to-peer video rooms<br>
-A signaling server introduces browsers. WebRTC carries calls and screen shares, with separate data channels for chat and file transfers.<br>
-<sub>Next.js · TypeScript · WebRTC · WebSocket</sub><br>
-<a href="https://paarley.onrender.com">Live demo</a> &nbsp;·&nbsp; <a href="https://github.com/Namansingh3264/Paarley/blob/main/docs/WEBRTC.md">System design notes</a><br><sub><a href="https://github.com/Namansingh3264/Paarley/blob/main/LICENSE">MIT · © 2026 Aditya Raj</a></sub></td>
-</tr>
-<tr>
-<td width="64" valign="top"><img width="52" src="assets/docsync.svg" alt=""></td>
-<td><strong><a href="https://github.com/Namansingh3264/DocSync">DocSync</a></strong> &nbsp;·&nbsp; Collaborative document editing<br>
-Concurrent edits travel as versioned ProseMirror steps. Collaborators can review changes, restore a revision, or share a document with view or edit access.<br>
-<sub>Next.js · Tiptap · ProseMirror · PostgreSQL</sub><br>
-<a href="https://docsync-ns3264.vercel.app">Live demo</a> &nbsp;·&nbsp; <a href="https://github.com/Namansingh3264/DocSync/blob/main/ARCHITECTURE.md">Explore document sync</a></td>
-</tr>
-<tr>
-<td width="64" valign="top"><img width="52" src="assets/repolens.svg" alt=""></td>
-<td><strong><a href="https://github.com/Namansingh3264/RepoLenss">RepoLens</a></strong> &nbsp;·&nbsp; Retrieval-augmented code search<br>
-Ask a question about a repository and follow the answer to its source lines. The retrieval pipeline combines BM25 keyword ranking with vector search over ONNX embeddings.<br>
-<sub>React · Python · FastAPI · ONNX Runtime</sub><br>
-<a href="https://repolens-black.vercel.app">Live demo</a> &nbsp;·&nbsp; <a href="https://github.com/Namansingh3264/RepoLenss/blob/main/backend/app/services/rag_service.py">Inspect the RAG pipeline</a><br><sub>Derived from Saurabh’s Code_Chat_AI · <a href="https://github.com/Namansingh3264/RepoLenss/blob/main/LICENSE">MIT license</a></sub></td>
-</tr>
-<tr>
-<td width="64" valign="top"><img width="52" src="assets/medilatch.svg" alt=""></td>
-<td><strong><a href="https://github.com/Namansingh3264/Medilatch2.0">Medilatch 2.0</a></strong> &nbsp;·&nbsp; Appointment scheduling<br>
-Patients browse doctors and reserve a time. A MongoDB transaction ties each booking to its slot, while staff dashboards let doctors and administrators manage appointments.<br>
-<sub>React · Vite · Express · MongoDB</sub><br>
-<a href="https://medilatch-2-0.vercel.app">Live demo</a> &nbsp;·&nbsp; <a href="https://github.com/Namansingh3264/Medilatch2.0/blob/main/server/controllers/appointments.js">Inspect booking logic</a><br><sub>Combines the original Medilatch apps, which included Prescripto artwork. <a href="https://github.com/Namansingh3264/Medilatch2.0#maintainer-and-license">Credits and license scope</a></sub></td>
-</tr>
-<tr>
-<td width="64" valign="top"><img width="52" src="assets/packetlens.svg" alt=""></td>
-<td><strong><a href="https://github.com/Namansingh3264/PacketLens">PacketLens</a></strong> &nbsp;·&nbsp; Network traffic analysis<br>
-Upload a PCAP capture to a Next.js dashboard. Its API invokes a multithreaded C++ inspection engine and returns a breakdown of the captured traffic.<br>
-<sub>C++17 · Next.js · Node.js</sub><br>
-<a href="https://dpi-dashboard-pbsa.onrender.com">Live demo</a> &nbsp;·&nbsp; <a href="https://github.com/Namansingh3264/PacketLens/blob/main/src/dpi_mt.cpp">Inspect the packet pipeline</a></td>
-</tr>
-</table>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/calendar-dark.svg"><img width="100%" alt="Annual contributions and streaks · 2025-12-28 / 2026-12-28" src="profile/cards/calendar-light.svg"></picture>
 
-## Engineering toolkit
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/snake-dark.svg"><img width="100%" alt="Contribution snake following active days" src="profile/cards/snake-light.svg"></picture>
 
-| Area | Technologies in the projects above |
-| --- | --- |
-| Full-stack development | `TypeScript` `React` `Next.js` `Vite` |
-| Backend engineering | `Node.js` `Express` `FastAPI` `PostgreSQL` `MongoDB` |
-| Generative AI & retrieval | `Python` `RAG` `BM25` `ONNX Runtime` |
-| Real-time & systems | `WebRTC` `WebSocket` `ProseMirror` `C++17` |
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/featured-dark.svg"><img width="100%" alt="Featured projects" src="profile/cards/featured-light.svg"></picture>
 
-## Education & competitive programming
+<table><tr><td width="50%" valign="top"><a href="https://github.com/Namansingh3264/Paarley"><img width="100%" alt="Paarley · Peer-to-peer rooms for calls, screen sharing, chat and file transfers." src="profile/cards/project-0.svg"></a><br><a href="https://github.com/Namansingh3264/Paarley"><img width="33%" alt="Source" src="profile/cards/action-source.svg"></a><a href="https://paarley.onrender.com"><img width="33%" alt="Live demo" src="profile/cards/action-demo.svg"></a><a href="https://github.com/Namansingh3264/Paarley/blob/main/docs/WEBRTC.md"><img width="33%" alt="Docs" src="profile/cards/action-docs.svg"></a><br><a href="https://github.com/Namansingh3264/Paarley/blob/main/LICENSE"><img width="100%" alt="MIT © 2026 Aditya Raj" src="profile/cards/credit-0.svg"></a></td><td width="50%" valign="top"><a href="https://github.com/Namansingh3264/DocSync"><img width="100%" alt="DocSync · Collaborative documents with versioned edits, revision history and share controls." src="profile/cards/project-1.svg"></a><br><a href="https://github.com/Namansingh3264/DocSync"><img width="33%" alt="Source" src="profile/cards/action-source.svg"></a><a href="https://docsync-ns3264.vercel.app"><img width="33%" alt="Live demo" src="profile/cards/action-demo.svg"></a><a href="https://github.com/Namansingh3264/DocSync/blob/main/ARCHITECTURE.md"><img width="33%" alt="Docs" src="profile/cards/action-docs.svg"></a></td></tr><tr><td width="50%" valign="top"><a href="https://github.com/Namansingh3264/RepoLenss"><img width="100%" alt="RepoLens · Trace answers back to source lines with hybrid keyword and vector search." src="profile/cards/project-2.svg"></a><br><a href="https://github.com/Namansingh3264/RepoLenss"><img width="33%" alt="Source" src="profile/cards/action-source.svg"></a><a href="https://repolens-black.vercel.app"><img width="33%" alt="Live demo" src="profile/cards/action-demo.svg"></a><a href="https://github.com/Namansingh3264/RepoLenss/blob/main/backend/app/services/rag_service.py"><img width="33%" alt="Docs" src="profile/cards/action-docs.svg"></a><br><a href="https://github.com/Namansingh3264/RepoLenss/blob/main/LICENSE"><img width="100%" alt="Derived from Saurabh’s Code_Chat_AI · MIT" src="profile/cards/credit-2.svg"></a></td><td width="50%" valign="top"><a href="https://github.com/Namansingh3264/Medilatch2.0"><img width="100%" alt="Medilatch 2.0 · Book doctor appointments with transactional slot reservations and staff dashboards." src="profile/cards/project-3.svg"></a><br><a href="https://github.com/Namansingh3264/Medilatch2.0"><img width="33%" alt="Source" src="profile/cards/action-source.svg"></a><a href="https://medilatch-2-0.vercel.app"><img width="33%" alt="Live demo" src="profile/cards/action-demo.svg"></a><a href="https://github.com/Namansingh3264/Medilatch2.0/blob/main/server/controllers/appointments.js"><img width="33%" alt="Docs" src="profile/cards/action-docs.svg"></a><br><a href="https://github.com/Namansingh3264/Medilatch2.0#maintainer-and-license"><img width="100%" alt="Original Medilatch apps · Prescripto artwork" src="profile/cards/credit-3.svg"></a></td></tr><tr><td colspan="2" align="center"><table width="50%"><tr><td><a href="https://github.com/Namansingh3264/PacketLens"><img width="100%" alt="PacketLens · Inspect PCAP traffic through a multithreaded packet engine and browser dashboard." src="profile/cards/project-4.svg"></a><br><a href="https://github.com/Namansingh3264/PacketLens"><img width="33%" alt="Source" src="profile/cards/action-source.svg"></a><a href="https://dpi-dashboard-pbsa.onrender.com"><img width="33%" alt="Live demo" src="profile/cards/action-demo.svg"></a><a href="https://github.com/Namansingh3264/PacketLens/blob/main/src/dpi_mt.cpp"><img width="33%" alt="Docs" src="profile/cards/action-docs.svg"></a></td></tr></table></td></tr></table>
 
-**B.Tech, Computer Science and Engineering** · IIIT Bhagalpur · 2024–2028<br>
-Former Lead, DevC · Development Club, IIIT Bhagalpur
+<a href="https://github.com/Namansingh3264"><img width="23%" alt="Contact Naman · GitHub" src="profile/cards/social-0.svg"></a> <a href="https://www.linkedin.com/in/naman-singh-a068972b2"><img width="23%" alt="Contact Naman · LinkedIn" src="profile/cards/social-1.svg"></a> <a href="mailto:namankumar171005@gmail.com"><img width="23%" alt="Contact Naman · Email" src="profile/cards/social-2.svg"></a> <a href="https://x.com/NamanSingh2488"><img width="23%" alt="Contact Naman · X" src="profile/cards/social-3.svg"></a>
 
-My competitive programming milestones (self-reported) include **500+ DSA problems** and **50+ rated contests**, with **3★ on CodeChef** and a **peak Codeforces rating of 1239**.
-
-## GitHub activity
-
-<!-- activity:start -->
-
-**446 contributions** · **11 public repositories**<br>
-Current streak **2 days** · Longest streak in this calendar **15 days**
-
-**Top languages by code size** · TypeScript 48.7% · JavaScript 24.5% · Python 11.6% · C++ 10.4% · CSS 3.4%
-
-<sub>Calendar from 2025-12-28 to 2026-12-28. Language shares cover owned public repositories, excluding forks.</sub>
-
-<!-- activity:end -->
-
-<img src="assets/contributions.svg" width="100%" alt="A snake travels through my GitHub contribution calendar. Brighter cells indicate more contributions.">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img width="100%" alt="git push origin main · Everything up-to-date." src="profile/cards/footer-light.svg"></picture>

@@ -1,0 +1,340 @@
+{
+  "username": "Namansingh3264",
+  "name": "Naman Singh",
+  "header": "NAMAN",
+  "intro": [
+    "Full Stack Development / Backend Engineering",
+    "RAG / Generative AI / System Design",
+    "Competitive Programming"
+  ],
+  "avatar": "profile/avatar.jpg",
+  "crop": {
+    "left": 285,
+    "top": 195,
+    "width": 650,
+    "height": 650
+  },
+  "silhouette": [
+    [
+      0.0046,
+      1.0
+    ],
+    [
+      0.1877,
+      0.9154
+    ],
+    [
+      0.3138,
+      0.8538
+    ],
+    [
+      0.3154,
+      0.7954
+    ],
+    [
+      0.2862,
+      0.7262
+    ],
+    [
+      0.2738,
+      0.6538
+    ],
+    [
+      0.2431,
+      0.6508
+    ],
+    [
+      0.2123,
+      0.5923
+    ],
+    [
+      0.2123,
+      0.4969
+    ],
+    [
+      0.2369,
+      0.4692
+    ],
+    [
+      0.2031,
+      0.4215
+    ],
+    [
+      0.1785,
+      0.3462
+    ],
+    [
+      0.1846,
+      0.2708
+    ],
+    [
+      0.2169,
+      0.1908
+    ],
+    [
+      0.2877,
+      0.1154
+    ],
+    [
+      0.3908,
+      0.0569
+    ],
+    [
+      0.5,
+      0.0354
+    ],
+    [
+      0.6308,
+      0.0477
+    ],
+    [
+      0.7308,
+      0.0877
+    ],
+    [
+      0.7923,
+      0.1646
+    ],
+    [
+      0.8185,
+      0.2646
+    ],
+    [
+      0.8231,
+      0.3785
+    ],
+    [
+      0.7846,
+      0.4277
+    ],
+    [
+      0.7462,
+      0.4492
+    ],
+    [
+      0.7477,
+      0.4769
+    ],
+    [
+      0.7754,
+      0.4754
+    ],
+    [
+      0.7723,
+      0.5492
+    ],
+    [
+      0.7569,
+      0.6308
+    ],
+    [
+      0.7354,
+      0.6508
+    ],
+    [
+      0.7246,
+      0.7185
+    ],
+    [
+      0.6985,
+      0.7831
+    ],
+    [
+      0.7015,
+      0.8569
+    ],
+    [
+      0.8123,
+      0.9231
+    ],
+    [
+      0.9969,
+      1.0
+    ]
+  ],
+  "themes": {
+    "light": [
+      "#FBF3EC",
+      "#EAD3CC",
+      "#1E0B0C",
+      "#7A5E5A",
+      "#F1E2DD",
+      "#F7C6BF",
+      "#F08A80",
+      "#E1141A",
+      "#9A0B10"
+    ],
+    "dark": [
+      "#140A0B",
+      "#2E1A1C",
+      "#FBF3EC",
+      "#A98F8B",
+      "#24100F",
+      "#5A0D12",
+      "#9A1218",
+      "#E1141A",
+      "#FF5A5E"
+    ]
+  },
+  "about": [
+    [
+      "Pursuing B.Tech in Computer Science at IIIT Bhagalpur",
+      "2024–2028"
+    ],
+    [
+      "Studied and worked with Generative AI, RAG and agentic AI systems.",
+      ""
+    ],
+    [
+      "Solved 600+ DSA problems and participated in 60+ rated contests.",
+      "self-reported"
+    ],
+    [
+      "CodeChef 3-star and Codeforces peak rating 1239.",
+      "self-reported"
+    ],
+    [
+      "Led DevC, Development Club at IIIT Bhagalpur",
+      "former role"
+    ]
+  ],
+  "stack": {
+    "Programming languages": [
+      "C++",
+      "Python",
+      "JavaScript",
+      "TypeScript",
+      "SQL"
+    ],
+    "Frontend engineering": [
+      "React",
+      "Next.js",
+      "HTML5",
+      "CSS3",
+      "Tailwind CSS",
+      "Vite",
+      "Tiptap"
+    ],
+    "Backend engineering": [
+      "Node.js",
+      "Express.js",
+      "FastAPI",
+      "REST APIs",
+      "WebSocket",
+      "WebRTC"
+    ],
+    "Generative AI & RAG": [
+      "LangChain",
+      "LangGraph",
+      "RAG",
+      "Generative AI",
+      "Agentic AI",
+      "Vector search",
+      "Embeddings",
+      "ONNX Runtime"
+    ],
+    "Databases": [
+      "PostgreSQL",
+      "MongoDB",
+      "PGlite", "Astra DB"
+    ],
+    "Deployment & tools": [
+      "Git",
+      "GitHub",
+      "GitHub Actions",
+      "Vercel",
+      "Render",
+      "Docker"
+    ]
+  },
+  "projects": [
+    {
+      "name": "Paarley",
+      "repo": "Paarley",
+      "language": "TypeScript",
+      "description": "Peer-to-peer rooms for calls, screen sharing, chat and file transfers.",
+      "tags": [
+        "Next.js",
+        "WebRTC",
+        "WebSocket"
+      ],
+      "demo": "https://paarley.onrender.com",
+      "doc": "docs/WEBRTC.md",
+      "credit": "MIT © 2026 Aditya Raj",
+      "license": "blob/main/LICENSE",
+      "url": "https://github.com/Namansingh3264/Paarley"
+    },
+    {
+      "name": "DocSync",
+      "repo": "DocSync",
+      "language": "TypeScript",
+      "description": "Collaborative documents with versioned edits, revision history and share controls.",
+      "tags": [
+        "Tiptap",
+        "ProseMirror",
+        "PostgreSQL"
+      ],
+      "demo": "https://docsync-ns3264.vercel.app",
+      "doc": "ARCHITECTURE.md",
+      "credit": "",
+      "license": "",
+      "url": "https://github.com/Namansingh3264/DocSync"
+    },
+    {
+      "name": "RepoLens",
+      "repo": "RepoLenss",
+      "language": "Python",
+      "description": "Trace answers back to source lines with hybrid keyword and vector search.",
+      "tags": [
+        "FastAPI",
+        "BM25",
+        "ONNX Runtime"
+      ],
+      "demo": "https://repolens-black.vercel.app",
+      "doc": "backend/app/services/rag_service.py",
+      "credit": "Derived from Saurabh’s Code_Chat_AI · MIT",
+      "license": "blob/main/LICENSE",
+      "url": "https://github.com/Namansingh3264/RepoLenss"
+    },
+    {
+      "name": "Medilatch 2.0",
+      "repo": "Medilatch2.0",
+      "language": "JavaScript",
+      "description": "Book doctor appointments with transactional slot reservations and staff dashboards.",
+      "tags": [
+        "React",
+        "Express",
+        "MongoDB"
+      ],
+      "demo": "https://medilatch-2-0.vercel.app",
+      "doc": "server/controllers/appointments.js",
+      "credit": "Original Medilatch apps · Prescripto artwork",
+      "license": "#maintainer-and-license",
+      "url": "https://github.com/Namansingh3264/Medilatch2.0"
+    },
+    {
+      "name": "PacketLens",
+      "repo": "PacketLens",
+      "language": "C++",
+      "description": "Inspect PCAP traffic through a multithreaded packet engine and browser dashboard.",
+      "tags": [
+        "C++17",
+        "Next.js",
+        "Node.js"
+      ],
+      "demo": "https://dpi-dashboard-pbsa.onrender.com",
+      "doc": "src/dpi_mt.cpp",
+      "credit": "",
+      "license": "",
+      "url": "https://github.com/Namansingh3264/PacketLens"
+    }
+  ],
+  "social": {
+    "GitHub": "https://github.com/Namansingh3264",
+    "LinkedIn": "https://www.linkedin.com/in/naman-singh-a068972b2",
+    "Email": "mailto:namankumar171005@gmail.com",
+    "X": "https://x.com/NamanSingh2488"
+  },
+  "portrait": "profile/portrait.webp",
+  "portraitGrid": 56
+}
