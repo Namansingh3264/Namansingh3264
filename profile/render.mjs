@@ -16,8 +16,8 @@ const anim=(markup,i=0,type='build')=>`<g class="motion" style="animation-name:$
 const titles={}
 const picture=(id,width,url)=>{
  const attrs=`width="${width}%" alt="${esc(titles[id])}"`
- if(url)return `<a href="${esc(url)}"><img ${attrs} src="profile/cards/${id}.svg"></a>`
- return `<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/${id}-dark.svg"><img ${attrs} src="profile/cards/${id}-light.svg"></picture>`
+ const img=`<img ${attrs} src="profile/cards/${id}.svg">`
+ return url?`<a href="${esc(url)}">${img}</a>`:img
 }
 const glyphs={N:['10001','11001','11001','10101','10011','10011','10001'],A:['01110','10001','10001','11111','10001','10001','10001'],M:['10001','11011','10101','10101','10001','10001','10001']}
 const slugs={'C++':'cplusplus','Next.js':'nextdotjs','Node.js':'nodedotjs',Email:'gmail','Express.js':'express','CSS3':'css','Tailwind CSS':'tailwindcss','ONNX Runtime':'onnx','GitHub Actions':'githubactions'}
@@ -132,26 +132,24 @@ for(const [theme,p] of Object.entries(c.themes)){
 }
 // GitHub rewrites anchors around picture elements. A single adaptive SVG
 // keeps each linked image and its destination together after sanitization.
-for(const id of Object.keys(titles).filter(id=>/^(project|action|credit|social)-/.test(id))){
+for(const id of Object.keys(titles)){
  const [light,dark]=['light','dark'].map(theme=>fs.readFileSync(dir+id+'-'+theme+'.svg','utf8'))
  const opening=light.slice(0,light.indexOf('>')+1)
  fs.writeFileSync(dir+id+'.svg',opening+'<title>'+esc(titles[id])+'</title><style>.night{display:none}@media(prefers-color-scheme:dark){.night{display:inline}.day{display:none}}</style><g class="day">'+light+'</g><g class="night">'+dark+'</g></svg>\n')
 }
 let parts=['hero','about','stack'].map(id=>picture(id,100))
 parts.push(picture('stats',49)+' '+picture('languages',49),picture('calendar',100),picture('snake',100),picture('featured',100))
-const projectCell=(p,i)=>{
- const actions=[['source',p.url],['demo',p.demo],['docs',p.url+'/blob/main/'+p.doc]]
- const buttons=actions.map(([id,url])=>picture('action-'+id,33,url)).join('')
- const credit=p.credit?'<br>'+picture('credit-'+i,100,p.url+(p.license.startsWith('#')?'':'/')+p.license):''
- return picture('project-'+i,100,p.url)+'<br>'+buttons+credit
-}
-const rows=[]
+const buttons=p=>[
+ ['source',p.url],['demo',p.demo],['docs',p.url+'/blob/main/'+p.doc]
+].map(([id,url])=>picture('action-'+id,49/3,url)).join('')
 for(let i=0;i<c.projects.length;i+=2){
  const pair=c.projects.slice(i,i+2)
- if(pair.length===1)rows.push('<tr><td colspan="2" align="center"><table width="50%"><tr><td>'+projectCell(pair[0],i)+'</td></tr></table></td></tr>')
- else rows.push('<tr>'+pair.map((p,j)=>'<td width="50%" valign="top">'+projectCell(p,i+j)+'</td>').join('')+'</tr>')
+ const bodies=pair.map((p,j)=>picture('project-'+(i+j),49,p.url)).join(' ')
+ const actions=pair.map(buttons).join(' ')
+ parts.push('<p align="center">'+bodies+'<br>'+actions+'</p>')
+ const credits=pair.map((p,j)=>p.credit?picture('credit-'+(i+j),49,p.url+(p.license.startsWith('#')?'':'/')+p.license):'')
+ if(credits.some(Boolean))parts.push('<p align="'+(credits.every(Boolean)?'center':credits[0]?'left':'right')+'">'+credits.filter(Boolean).join(' ')+'</p>')
 }
-parts.push('<table>'+rows.join('')+'</table>')
 parts.push(Object.entries(c.social).map(([name,url],i)=>picture('social-'+i,23,url)).join(' '),picture('footer',100))
 fs.writeFileSync('README.md',parts.join('\n\n')+'\n')
 const content=parts.map(s=>'<section>'+s.replace(/\[([^\]]+)\]\(([^)]+)\)/g,'<a href="$2">$1</a>')+'</section>').join('\n')
