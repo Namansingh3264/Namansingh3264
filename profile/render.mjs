@@ -85,10 +85,10 @@ for(const [theme,p] of Object.entries(c.themes)){
  if(data){
  const days=data.contributionCalendar.weeks.flatMap(w=>w.contributionDays)
  const end=days.at(-1).date,period=days[0].date+' / '+end
- const stats=[['commits',data.totalCommitContributions],['PRs',data.totalPullRequestContributions],['issues',data.publicIssues],['stars',data.stars],['repos',data.repositories]]
+ const stats=[['commits',data.creditedCommits],['PRs',data.publicPRs],['issues',data.publicIssues],['stars',data.stars],['repos',data.repositories]].filter(([,v])=>Number.isSafeInteger(v)&&v>=0)
  const max=Math.max(1,...stats.map(a=>a[1]))
  await card('stats',630,378,'GitHub statistics · '+stats.map(a=>a.join(' ')).join(', '),head('github / activity',data.followers+' followers',630)+stats.map(([s,v],i)=>{const x=38+i*115,n=v?Math.max(1,Math.round(10*Math.log1p(v)/Math.log1p(max))):0
- return txt(x+42,223-15*n,v,22,ink,'middle')+loop(n*6,j=>anim(rect(x+j%6*14,229-Math.floor(j/6)*15,12,12,sq[2+Math.floor(j/6)%3],2),j/70,'drop'))+txt(x+42,269,s,18,muted,'middle')}).join('')+txt(30,303,'Commits & PRs: '+period,15,muted)+txt(30,329,'Issues: lifetime public authored / '+data.totalIssueContributions+' in calendar',15,muted)+txt(30,355,'Stars & repos: owned public non-forks as of '+end,15,muted))
+ return txt(x+42,223-15*n,v,22,ink,'middle')+loop(n*6,j=>anim(rect(x+j%6*14,229-Math.floor(j/6)*15,12,12,sq[2+Math.floor(j/6)%3],2),j/70,'drop'))+txt(x+42,269,s,18,muted,'middle')}).join('')+txt(30,303,'Commits: lifetime GitHub-credited contributions',15,muted)+txt(30,329,'Lifetime public authored: PRs ('+data.publicMergedPRs+' merged) & issues',15,muted)+txt(30,355,'Stars & repos: owned public non-forks as of '+end,15,muted))
  const langs=Object.entries(data.languages).sort((a,b)=>b[1].bytes-a[1].bytes),sum=langs.reduce((v,[,l])=>v+l.bytes,0)
  const groups=langs.slice(0,6).map(([name,l])=>({name,color:l.color,pct:l.bytes*100/sum}))
  if(langs.length>6)groups.push({name:'Other',color:muted,pct:100-groups.reduce((a,l)=>a+l.pct,0)})
