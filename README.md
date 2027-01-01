@@ -6,7 +6,7 @@
 
 <img width="49%" alt="GitHub statistics · commits 79, PRs 2, issues 1, stars 1, repos 11" src="profile/cards/stats.svg"> <img width="49%" alt="Languages by bytes in owned public non-fork repositories" src="profile/cards/languages.svg">
 
-<img width="100%" alt="Annual contributions and streaks · 2025-12-28 / 2026-12-31" src="profile/cards/calendar.svg">
+<img width="100%" alt="Annual contributions and streaks · 2025-12-28 / 2027-01-01" src="profile/cards/calendar.svg">
 
 <img width="100%" alt="Contribution snake following active days" src="profile/cards/snake.svg">
 
